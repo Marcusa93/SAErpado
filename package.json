@@ -1,0 +1,11 @@
+{
+  "name": "saerpado",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:connection": "node --env-file=.env.local scripts/test-connection.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.3"
+  }
+}
