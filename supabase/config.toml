@@ -1,0 +1,4 @@
+project_id = "oostwodfuzlxuvoewqth"
+
+[functions.sae-search-case]
+verify_jwt = false
